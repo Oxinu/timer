@@ -25,8 +25,7 @@ Ohne Supabase-Zugangsdaten läuft ein **Demo-Modus**: Teilen funktioniert dann n
 ## Veröffentlichen (Vercel)
 
 1. Repo auf https://vercel.com importieren (Framework: Vite).
-2. Unter Environment Variables `VITE_SUPABASE_URL` und `VITE_SUPABASE_ANON_KEY` eintragen.
-3. Deploy. `vercel.json` sorgt dafür, dass Links wie `/t/abc123` funktionieren.
+2. Deploy. Die Supabase-Zugangsdaten stehen in `.env.production` (öffentlicher Schlüssel, kein Geheimnis). `vercel.json` sorgt dafür, dass Links wie `/t/abc123` funktionieren.
 
 ## Nächste Schritte
 
